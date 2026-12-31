@@ -19,7 +19,7 @@ li { margin: .35rem 0; } a { color: var(--accent); }
 <p>In force since 31 December 2026. It covers Memo for Android (com.pbg.pomnyu), called «Помню» in Russian. <a href="../" lang="ru">По-русски</a></p>
 
 <h2>In short</h2>
-<p>Speech is recognised on the phone itself. The developer receives no sound, text, voices or reminders: the app has no server and no accounts. Yandex ads receive technical data about the device, but not what is written down.</p>
+<p>Speech is recognised on the phone itself. The developer receives no sound, text, voices or reminders: the app has no accounts. There is only a waiting list for the cloud version, which anyone may join without giving a name. Yandex ads receive technical data about the device, but not what is written down.</p>
 
 <h2>What is kept on the phone and why</h2>
 <ul>
@@ -34,6 +34,7 @@ li { margin: .35rem 0; } a { color: var(--accent); }
 <ul>
 <li><b>Calendar.</b> If the user turns the calendar on, the text and time of reminders are written to the chosen calendar on the phone. When the user asks by voice to move or cancel something, the app also reads the upcoming events of that calendar, and changes an event only after the user confirms. What it reads stays on the phone. The service behind the calendar, for example Google, may sync it.</li>
 <li><b>Downloading the model.</b> Once, the app downloads the model for summaries from huggingface.co. The site sees the IP address, as with any download. Nothing that was written down is sent there.</li>
+<li><b>Waiting list for the cloud version.</b> When the user opens the Cloud section, the app asks Google Firebase how many people have joined. If the user joins the list, a random number, the chosen option and the time are sent there. No name, email, phone number or transcripts are sent. Google sees the IP address. This is needed to learn whether there is interest in a paid version and to show everybody the total number. A place in the list is kept until the user leaves it or the list is closed. How Google handles data is described in <a href="https://firebase.google.com/support/privacy">the Firebase documentation</a>.</li>
 <li><b>Ads.</b> The banner is shown by the Yandex Mobile Ads SDK. It may receive the advertising ID, IP address, phone model, system version, network type, and data about views and taps. This is needed to show ads, count them and prevent fraud. The app does not consent to personalised ads and does not pass on the location. How Yandex handles data is described in <a href="https://yandex.com/legal/confidential/">its privacy policy</a>.</li>
 </ul>
 <p>User data is not sold.</p>
@@ -48,7 +49,7 @@ li { margin: .35rem 0; } a { color: var(--accent); }
 </ul>
 
 <h2>How to delete data</h2>
-<p>Swipe a single entry to the right. The “Delete everything” button in the More tab erases text, voices, summaries and reminders. Removing the app erases everything too. Events already added to the calendar are deleted in the calendar itself. The advertising ID can be reset in the Android settings.</p>
+<p>Swipe a single entry to the right. The “Delete everything” button in the More tab erases text, voices, summaries and reminders. Removing the app also erases everything kept on the phone. To leave the waiting list, press “Leave the list” in the Cloud section before removing the app. Events already added to the calendar are deleted in the calendar itself. The advertising ID can be reset in the Android settings.</p>
 
 <h2>Other people</h2>
 <p>The words of other people may be written down. Tell the people you talk to, and follow the laws of your country.</p>
